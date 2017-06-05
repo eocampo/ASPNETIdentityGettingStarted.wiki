@@ -55,7 +55,7 @@ The highlighted code above shows the OWIN AuthenticationManager.SignOut method. 
 ## Components of ASP.NET Identity
 The diagram below shows the components of the ASP.NET Identity system. The packages in blue make up the ASP.NET Identity system. All the other packages and dependencies which are needed to use the ASP.NET Identity system in ASP.NET applications.
 
-
+[[images/ASPNETIdentityGettingStartedDiagram001.png]]
 
 ## References
 
